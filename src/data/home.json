@@ -1,0 +1,149 @@
+{
+ "banners": [
+  "/images/banner-1-5416j43.webp",
+  "/images/banner-2-5564j43.webp"
+ ],
+ "categoryTitle": "Bạn đang tìm gì?",
+ "categories": [
+  {
+   "title": "Lều Du Lịch Cắm Trại",
+   "href": "/leu-du-lich-cam-trai-1269p.html",
+   "image": "/images/leu-du-lich-cam-trai-5584j43.webp"
+  },
+  {
+   "title": "Glamping",
+   "href": "/glamping-1270p.html",
+   "image": "/images/glamping-5593j43.webp"
+  },
+  {
+   "title": "Dụng Cụ Nấu Ăn",
+   "href": "/dung-cu-nau-an-1271p.html",
+   "image": "/images/dung-cu-nau-an-5585j43.webp"
+  },
+  {
+   "title": "Đồ leo núi - Chạy bộ",
+   "href": "/do-leo-nui-chay-bo-1263p.html",
+   "image": "/images/do-leo-nui-chay-bo-5587j43.webp"
+  },
+  {
+   "title": "Xe đạp thể thao",
+   "href": "/xe-dap-the-thao-1264p.html",
+   "image": "/images/xe-dap-the-thao-5590j43.webp"
+  },
+  {
+   "title": "Thể thao nước",
+   "href": "/the-thao-nuoc-1265p.html",
+   "image": "/images/the-thao-nuoc-5589j43.webp"
+  },
+  {
+   "title": "Nitecore - Đèn pin siêu sáng",
+   "href": "/nitecore-den-pin-sieu-sang-1266p.html",
+   "image": "/images/nitecore-den-pin-sieu-sang-5588j43.webp"
+  },
+  {
+   "title": "Du lịch công tác",
+   "href": "/du-lich-cong-tac-1267p.html",
+   "image": "/images/du-lich-cong-tac-5586j43.webp"
+  },
+  {
+   "title": "Thương Hiệu",
+   "href": "/thuong-hieu-1268p.html",
+   "image": "/images/thuong-hieu-5591j43.webp"
+  },
+  {
+   "title": "Khuyến mãi",
+   "href": "/san-pham.html?type=1",
+   "image": "/images/khuyen-mai-5592j43.webp"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Đồ cắm trại - Camping",
+   "href": "/do-cam-trai-camping-1262p.html",
+   "products": [
+    "/am-dun-nuoc-cao-cap-campingmoon-sw-6-547.html",
+    "/am-dun-da-ngoai-campingmoon-light-teapot-cao-cap-546.html",
+    "/tang-leu-trung-tam-da-ngoai-naturehike-nh20tm007-glamping-545.html",
+    "/leu-4-nguoi-p-series-naturehike-nh18z044-p-cam-trai-gia-dinh-544.html",
+    "/leu-chong-nong-cao-cap-naturehike-cnk2300zp021-543.html",
+    "/leu-glamping-phong-cach-mong-co-naturehike-nh20zp009-542.html",
+    "/leu-thay-do-ve-sinh-ngoai-troi-naturehike-nh17z002-p-541.html",
+    "/leu-chong-nuoc-naturehike-p-series-mang-di-cam-trai-trekking-leo-nui-540.html",
+    "/leu-1-nguoi-naturehike-nh18a095-d-539.html",
+    "/leu-tu-bung-chong-nuoc-naturehike-nh21zp008-538.html"
+   ]
+  },
+  {
+   "title": "Đồ leo núi - Chạy bộ",
+   "href": "/do-leo-nui-chay-bo-1263p.html",
+   "products": [
+    "/bo-goi-ho-tro-cuong-do-cao-naturehike-cnk2650ds010-560.html",
+    "/xa-cap-bo-ong-sieu-ben-rockbros-21400014-553.html",
+    "/quan-gio-co-gian-4-chieu-rockbros-ypk025-552.html",
+    "/naturehike-cnk2450jj024-mau-ban-gap-gon-danh-cho-trekker-nha-leo-nui-551.html",
+    "/gay-chay-trail-leo-nui-naturehike-cnk2450ds012-cnk2450ds013-550.html",
+    "/mu-rong-vanh-naturehike-nh22mz001-trekking-leo-nui-549.html"
+   ]
+  },
+  {
+   "title": "Xe đạp thể thao",
+   "href": "/xe-dap-the-thao-1264p.html",
+   "products": [
+    "/xe-dap-mtb-da-dung-rockbros-mt300-559.html",
+    "/xe-dap-gap-rockbros-vds-20-phong-cach-co-dien-558.html",
+    "/xe-dap-gap-gon-03-lan-rockbros-hrs-16-557.html",
+    "/xe-dap-gap-dang-the-thao-da-dung-rockbros-acs-16m-556.html",
+    "/xe-dap-gap-da-dung-rockbros-skn-20e-555.html",
+    "/xe-dap-dia-hinh-cho-moi-nhu-cau-su-dung-rockbros-mt200-554.html"
+   ]
+  }
+ ],
+ "newsTitle": "Tin tức mới",
+ "news": [
+  {
+   "href": "/da-phuc-bien-bai-chan-trau-thanh-diem-cam-trai-ben-song-ca-lo-247a.html",
+   "title": "Đa Phúc biến ‘bãi chăn trâu’ thành điểm cắm trại bên sông Cà Lồ",
+   "image": "/images/da-phuc-bien-bai-chan-trau-thanh-diem-cam-trai-ben-song-ca-lo-5581j43x13.webp",
+   "category": "Tin tức",
+   "desc": "Thảm cỏ non xanh bên sông Cà Lồ vốn chỉ là nơi chăn thả gia súc của bà con địa phương xã Đa Phúc (Hà Nội), nay được thổi làn gió mới thành điểm cắm trại view “triệu đô”.",
+   "date": "26-08-2026 16:45",
+   "datetime": "2026-08-26T16:45:41+07:00"
+  },
+  {
+   "href": "/bai-bien-tren-nui-hap-dan-nguoi-dan-va-du-khach-246a.html",
+   "title": "'Bãi biển trên núi' hấp dẫn người dân và du khách",
+   "image": "/images/bai-bien-tren-nui-hap-dan-nguoi-dan-va-du-khach-5576j43x13.webp",
+   "category": "Tin tức",
+   "desc": "Giữa cái nắng oi ả của vùng núi, bãi cát ven bờ kè sông Ba đoạn qua xã Sơn Hòa, Đắk Lắk (trước là huyện Sơn Hòa, Phú Yên) trở thành điểm cắm trại, nghỉ mát của nhiều người và được họ gọi vui là “bãi biển trên núi”.",
+   "date": "26-08-2026 16:43",
+   "datetime": "2026-08-26T16:43:01+07:00"
+  },
+  {
+   "href": "/8-500-nguoi-ve-thao-nguyen-bui-hui-cham-vao-may-245a.html",
+   "title": "8.500 người về thảo nguyên Bùi Hui 'chạm vào mây'",
+   "image": "/images/8-500-nguoi-ve-thao-nguyen-bui-hui-cham-vao-may-5573j43x13.webp",
+   "category": "Tin tức",
+   "desc": "Giữa những triền cỏ xanh và đồi sim tím, khoảng 8.500 người đã tìm về thảo nguyên Bùi Hui để cắm trại, thả diều, trekking, ngắm mây và chạm vào mây, hòa vào không gian văn hóa của đồng bào H'rê.",
+   "date": "26-08-2026 16:41",
+   "datetime": "2026-08-26T16:41:40+07:00"
+  },
+  {
+   "href": "/leu-cam-trai-tuong-lai-gio-thoi-cham-nhe-cung-tao-dien-244a.html",
+   "title": "Lều cắm trại tương lai: Gió thổi, chạm nhẹ cũng tạo điện",
+   "image": "/images/leu-cam-trai-tuong-lai-gio-thoi-cham-nhe-cung-tao-dien-5568j43x13.webp",
+   "category": "Tin tức",
+   "desc": "Các nhà khoa học phát triển loại lều thông minh có thể thu năng lượng từ gió, rung động và cả những cú chạm nhẹ, tạo điện cho đèn, cảm biến và thiết bị công suất thấp.",
+   "date": "26-08-2026 16:39",
+   "datetime": "2026-08-26T16:39:55+07:00"
+  },
+  {
+   "href": "/camping-giua-thanh-pho-243a.html",
+   "title": "Camping giữa thành phố",
+   "image": "/images/camping-giua-thanh-pho-5565j43x13.webp",
+   "category": "Tin tức",
+   "desc": "Người ta đùa nhau rằng đặc sản Thành phố Hồ Chí Minh là kẹt xe và ồn ào, ấy vậy mà vẫn có người tìm ra được những chốn xanh yên bình để camping (cắm trại) vui vẻ với gia đình, bạn bè ngay giữa lòng đô thị nhộn nhịp.",
+   "date": "26-08-2026 16:38",
+   "datetime": "2026-08-26T16:38:21+07:00"
+  }
+ ]
+}
