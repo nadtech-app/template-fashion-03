@@ -1,0 +1,370 @@
+{
+ "name": "GearBuff",
+ "logo": "/images/logo-5414j43.webp",
+ "promos": [
+  "Thêm vào giỏ hàng 2.000.000 đ để được miễn phí vận chuyển",
+  "Đổi hàng miễn phí tại cửa hàng"
+ ],
+ "menu": [
+  {
+   "title": "Đồ Cắm Trại - Camping",
+   "href": "/do-cam-trai-camping-1262p.html",
+   "children": [
+    {
+     "title": "Lều Du Lịch Cắm Trại",
+     "href": "/leu-du-lich-cam-trai-1269p.html",
+     "children": [
+      {
+       "title": "Lều gấp gọn 1-4 người",
+       "href": "/leu-gap-gon-1-4-nguoi-1281p.html",
+       "children": []
+      },
+      {
+       "title": "Lều tự bung 2-4 người",
+       "href": "/leu-tu-bung-2-4-nguoi-1282p.html",
+       "children": []
+      },
+      {
+       "title": "Lều 6-8 người",
+       "href": "/leu-6-8-nguoi-1283p.html",
+       "children": []
+      },
+      {
+       "title": "Tăng dã ngoại - Lều vệ sinh",
+       "href": "/tang-da-ngoai-leu-ve-sinh-1284p.html",
+       "children": []
+      },
+      {
+       "title": "Phụ kiện lều",
+       "href": "/phu-kien-leu-1285p.html",
+       "children": []
+      }
+     ]
+    },
+    {
+     "title": "Glamping",
+     "href": "/glamping-1270p.html",
+     "children": [
+      {
+       "title": "Lều Glamping",
+       "href": "/leu-glamping-1277p.html",
+       "children": []
+      },
+      {
+       "title": "Bàn ghế Glamping",
+       "href": "/ban-ghe-glamping-1278p.html",
+       "children": []
+      },
+      {
+       "title": "Nội thất glamping",
+       "href": "/noi-that-glamping-1279p.html",
+       "children": []
+      },
+      {
+       "title": "Ngoại thất glamping",
+       "href": "/ngoai-that-glamping-1280p.html",
+       "children": []
+      }
+     ]
+    },
+    {
+     "title": "Dụng Cụ Nấu Ăn",
+     "href": "/dung-cu-nau-an-1271p.html",
+     "children": [
+      {
+       "title": "Bếp cắm trại",
+       "href": "/bep-cam-trai-1286p.html",
+       "children": []
+      },
+      {
+       "title": "Bếp nướng BBQ",
+       "href": "/bep-nuong-bbq-1287p.html",
+       "children": []
+      },
+      {
+       "title": "Xoong Nồi Chảo Camping",
+       "href": "/xoong-noi-chao-camping-1288p.html",
+       "children": []
+      },
+      {
+       "title": "Bát Đĩa Thìa Dĩa Cốc Camping",
+       "href": "/bat-dia-thia-dia-coc-camping-1289p.html",
+       "children": []
+      },
+      {
+       "title": "Dụng Cụ Pha Chế Cafe",
+       "href": "/dung-cu-pha-che-cafe-1290p.html",
+       "children": []
+      },
+      {
+       "title": "Dụng cụ làm bếp khác",
+       "href": "/dung-cu-lam-bep-khac-1291p.html",
+       "children": []
+      }
+     ]
+    },
+    {
+     "title": "Túi Ngủ Đệm Hơi Giường Thảm",
+     "href": "/tui-ngu-dem-hoi-giuong-tham-1272p.html",
+     "children": []
+    },
+    {
+     "title": "Đựng Bảo Quản Thực Phẩm",
+     "href": "/dung-bao-quan-thuc-pham-1273p.html",
+     "children": []
+    },
+    {
+     "title": "Bàn Ghế Cắm Trại",
+     "href": "/ban-ghe-cam-trai-1274p.html",
+     "children": [
+      {
+       "title": "Ghế Cắm Trại",
+       "href": "/ghe-cam-trai-1292p.html",
+       "children": []
+      },
+      {
+       "title": "Ghế Xếp Mini",
+       "href": "/ghe-xep-mini-1293p.html",
+       "children": []
+      },
+      {
+       "title": "Bàn xếp cắm trại",
+       "href": "/ban-xep-cam-trai-1294p.html",
+       "children": []
+      },
+      {
+       "title": "Ghế Kermit - Ghế cà phê phong cách cắm trại",
+       "href": "/ghe-kermit-ghe-ca-phe-phong-cach-cam-trai-1295p.html",
+       "children": []
+      }
+     ]
+    },
+    {
+     "title": "Đồ Điện Cắm Trại",
+     "href": "/do-dien-cam-trai-1275p.html",
+     "children": [
+      {
+       "title": "Đèn cắm trại",
+       "href": "/den-cam-trai-1296p.html",
+       "children": []
+      },
+      {
+       "title": "Máy bơm điện",
+       "href": "/may-bom-dien-1297p.html",
+       "children": []
+      },
+      {
+       "title": "Đèn Pin Đội Đầu - Đeo Trán",
+       "href": "/den-pin-doi-dau-deo-tran-1298p.html",
+       "children": []
+      }
+     ]
+    },
+    {
+     "title": "Giá kệ xe kéo để đồ",
+     "href": "/gia-ke-xe-keo-de-do-1276p.html",
+     "children": []
+    }
+   ]
+  },
+  {
+   "title": "Đồ leo núi - Chạy bộ",
+   "href": "/do-leo-nui-chay-bo-1263p.html",
+   "children": [
+    {
+     "title": "Giày Leo Núi Nam",
+     "href": "/giay-leo-nui-nam-1299p.html",
+     "children": []
+    },
+    {
+     "title": "Giày Leo Núi Nữ",
+     "href": "/giay-leo-nui-nu-1300p.html",
+     "children": []
+    },
+    {
+     "title": "Giày đi nước/Đi biển",
+     "href": "/giay-di-nuoc-di-bien-1301p.html",
+     "children": []
+    },
+    {
+     "title": "Balo Hiking vs Trekking",
+     "href": "/balo-hiking-vs-trekking-1302p.html",
+     "children": []
+    },
+    {
+     "title": "Quần áo mau khô",
+     "href": "/quan-ao-mau-kho-1303p.html",
+     "children": []
+    },
+    {
+     "title": "Mũ nón/gậy leo núi",
+     "href": "/mu-non-gay-leo-nui-1304p.html",
+     "children": []
+    },
+    {
+     "title": "Đồ Chạy Bộ",
+     "href": "/do-chay-bo-1305p.html",
+     "children": []
+    }
+   ]
+  },
+  {
+   "title": "Xe đạp thể thao",
+   "href": "/xe-dap-the-thao-1264p.html",
+   "children": [
+    {
+     "title": "Xe đạp gấp đô thị",
+     "href": "/xe-dap-gap-do-thi-1306p.html",
+     "children": []
+    },
+    {
+     "title": "MTB đa dụng",
+     "href": "/mtb-da-dung-1307p.html",
+     "children": []
+    },
+    {
+     "title": "Mũ bảo hiểm xe đạp",
+     "href": "/mu-bao-hiem-xe-dap-1308p.html",
+     "children": []
+    },
+    {
+     "title": "Đèn pha/Đèn hậu",
+     "href": "/den-pha-den-hau-1309p.html",
+     "children": []
+    },
+    {
+     "title": "Kính mắt đạp xe",
+     "href": "/kinh-mat-dap-xe-1310p.html",
+     "children": []
+    },
+    {
+     "title": "Găng tay/Phụ kiện",
+     "href": "/gang-tay-phu-kien-1311p.html",
+     "children": []
+    }
+   ]
+  },
+  {
+   "title": "Thể thao nước",
+   "href": "/the-thao-nuoc-1265p.html",
+   "children": []
+  },
+  {
+   "title": "Nitecore - Đèn pin siêu sáng",
+   "href": "/nitecore-den-pin-sieu-sang-1266p.html",
+   "children": [
+    {
+     "title": "Đèn pin đội đầu thám hiểm",
+     "href": "/den-pin-doi-dau-tham-hiem-1312p.html",
+     "children": []
+    },
+    {
+     "title": "Đèn pin cầm tay tác chiến",
+     "href": "/den-pin-cam-tay-tac-chien-1313p.html",
+     "children": []
+    },
+    {
+     "title": "Pin/Sạc dự phòng",
+     "href": "/pin-sac-du-phong-1314p.html",
+     "children": []
+    },
+    {
+     "title": "Túi/Balo tác chiến",
+     "href": "/tui-balo-tac-chien-1315p.html",
+     "children": []
+    }
+   ]
+  },
+  {
+   "title": "Du lịch công tác",
+   "href": "/du-lich-cong-tac-1267p.html",
+   "children": []
+  },
+  {
+   "title": "Thương Hiệu",
+   "href": "/thuong-hieu-1268p.html",
+   "children": []
+  }
+ ],
+ "subnav": [
+  {
+   "title": "Trang chủ",
+   "href": "/"
+  },
+  {
+   "title": "Giới thiệu",
+   "href": "/gioi-thieu-1258c.html"
+  },
+  {
+   "title": "Tin tức",
+   "href": "/tin-tuc.html"
+  },
+  {
+   "title": "Liên hệ",
+   "href": "/lien-he.html"
+  }
+ ],
+ "highlight": {
+  "title": "Khuyến mãi sốc",
+  "href": "/san-pham.html?type=1"
+ },
+ "contact": {
+  "phone": "0859571638",
+  "phoneDisplay": "0859.571.638",
+  "email": "nad.duyna@gmail.com",
+  "zalo": "https://zalo.me/0859571638",
+  "facebook": "https://www.facebook.com/Saccapabha",
+  "messenger": "https://m.me/Saccapabha",
+  "address": "TP. Hồ Chí Minh",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=10.8760099%2C106.6060001",
+  "mapEmbed": "https://maps.google.com/maps?q=10.8760099,106.6060001&z=15&output=embed"
+ },
+ "benefits": [
+  {
+   "title": "Vận chuyển nhanh chóng",
+   "desc": "Đóng hàng kỹ lưỡng, vận chuyển nhanh chóng và an toàn"
+  },
+  {
+   "title": "Hàng chính hãng",
+   "desc": "Đảm bảo chất lượng sản phẩm chính hãng"
+  },
+  {
+   "title": "Hỗ trợ tư vấn tận tâm",
+   "desc": "Hỗ trợ khách hàng sản phẩm phù hợp với nhu cầu và túi tiền"
+  },
+  {
+   "title": "Bảo hành uy tín",
+   "desc": "Mỗi sản phẩm chính hãng đều đi kèm phiếu bảo hành"
+  }
+ ],
+ "footer": {
+  "company": "Công Ty TNHH BUFF CORP",
+  "registration": [
+   "Số ĐKKD: 0319052186, ngày cấp: 25/07/2025",
+   "Nơi cấp: Sở Kế hoạch và đầu tư TP.HCM."
+  ],
+  "columns": [
+   {
+    "title": "Về chúng tôi",
+    "links": [
+     "Giới thiệu",
+     "Liên hệ",
+     "Điều khoản sử dụng",
+     "Chính sách bảo mật"
+    ]
+   },
+   {
+    "title": "Hỗ trợ",
+    "links": [
+     "Hướng dẫn mua hàng",
+     "Hướng dẫn thanh toán",
+     "Hướng dẫn giao hàng",
+     "Hướng dẫn đổi trả"
+    ]
+   }
+  ],
+  "connectTitle": "Kết nối với chúng tôi",
+  "badge": "/images/logo-da-thong-bao-bo-cong-thuong-2723j27.webp"
+ },
+ "sideBanner": "/images/banner-2-5564j43.webp"
+}

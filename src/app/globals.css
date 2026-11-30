@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/* GearBuff tokens, read from the source's :root custom properties */
+@theme inline {
+  --font-sans: var(--font-be-vietnam), ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #4b5320;
+  --color-primary-hover: #3c4315;
+  --color-secondary: #ff5f15;
+  --color-secondary-hover: #e1500d;
+  --color-price: #dc3545;
+  --color-text: #515d66;
+  --color-line: #e9ecef;
+  --color-page: #f4f4f7;
+  --color-blue: #2b38d1;
+  --color-star: #ffc107;
+  --color-foot: #d1d5db;
+}
+
+html {
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+}
+body {
+  background: var(--color-page);
+  color: #000;
+  font-size: 15px;
+}
+
+/* Rich text from product descriptions / posts */
+.gb-content { color: var(--color-text); line-height: 1.6; }
+.gb-content p { margin: 0 0 15px; }
+.gb-content h2, .gb-content h3 { color: #000; font-weight: 600; font-size: 20px; margin: 20px 0 12px; }
+.gb-content img { max-width: 100% !important; height: auto; border-radius: 4px; margin: 0 auto; }
+.gb-content figure { margin: 0 0 15px; }
+.gb-content figcaption { text-align: center; font-size: 14px; font-style: italic; }
+.gb-content figcaption p { margin: 6px 0 0; }
+.gb-content a { color: var(--color-primary); text-decoration: underline; }
+.gb-content ul { list-style: disc; padding-left: 20px; margin-bottom: 15px; }
+.gb-content table { width: 100%; border-collapse: collapse; margin-bottom: 15px; }
+.gb-content td, .gb-content th { border: 1px solid var(--color-line); padding: 6px 10px; }
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+:root {
+  --font-be-vietnam: "Be Vietnam Pro";
+}
