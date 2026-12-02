@@ -38,7 +38,7 @@ export function Footer() {
             <ul className="mb-5 flex gap-[10px]">
               <li>
                 <a href={contact.facebook} target="_blank" rel="noopener" aria-label="Facebook" className="grid h-10 w-10 place-items-center rounded bg-[#f4f4f7] text-black hover:bg-secondary hover:text-white">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d={FB} /></svg>
+                  <i className="fa-brands fa-facebook-f" style={{ fontSize: 16 }} aria-hidden="true" />
                 </a>
               </li>
               <li>

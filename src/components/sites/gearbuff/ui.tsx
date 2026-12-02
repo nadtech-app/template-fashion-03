@@ -67,7 +67,7 @@ export function ProductCard({ href }: { href: string }) {
         )}
         {p.badgeNew && <span className="absolute right-[10px] top-[10px] rounded-[5px] bg-blue px-[10px] py-[4px] text-[11px] font-medium text-white">{p.badgeNew}</span>}
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        {p.hot && <img src="/images/badge-hot.webp" alt="Hot" className="absolute right-[10px] top-[10px] h-[50px] w-[30px] object-contain" />}
+        {p.hot && <i className="fa-solid fa-fire absolute right-[10px] top-[10px] h-[50px] w-[30px] object-contain" style={{ fontSize: 48 }} aria-label="Hot" role="img" />}
       </div>
       <div className="flex flex-1 flex-col px-[10px] pb-[10px] xl:px-5 xl:pb-5">
         <h3 className="mb-2 line-clamp-2 min-h-[42px] text-[14px] font-medium leading-[1.5] xl:text-[15px]">
